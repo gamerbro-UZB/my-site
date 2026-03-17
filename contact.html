@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<title>Baylanis</title>
+<style>
+    /* Umumiy sahifa */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* Form konteyner */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Sarlavha */
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Form grid */
+.form-group {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px 20px;
+}
+
+/* Label */
+label {
+    font-size: 14px;
+    color: #444;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Input va textarea */
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+/* Focus effekti */
+input:focus,
+textarea:focus {
+    border-color: #4a90e2;
+    outline: none;
+}
+
+/* Textarea alohida */
+textarea {
+    resize: none;
+    height: 100px;
+    grid-column: span 2;
+}
+
+/* Tugma */
+button {
+    margin-top: 15px;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    background-color: rgb(131, 113, 113);
+    color: #fff;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: black;
+}
+
+/* Responsive (telefon uchun) */
+@media (max-width: 600px) {
+    .form-group {
+        grid-template-columns: 1fr;
+    }
+
+    textarea {
+        grid-column: span 1;
+    }
+}
+
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="index.html">Birinshi bet</a>
+<a href="about.html">Qalalar</a>
+<a href="gallery.html">Galereya</a>
+<a href="contact.html">Registraciya</a>
+</nav>
+</header>
+
+
+<div class="container">
+    <h2>Biz benen baylanisiw</h2>
+
+    <form>
+        <div class="form-group">
+            <div>
+                <label>Familiyangiz</label>
+                <input type="text">
+            </div>
+
+            <div>
+                <label>Ismingiz</label>
+                <input type="text">
+            </div>
+
+            <div>
+                <label>Email</label>
+                <input type="email">
+            </div>
+
+            <div>
+                <label>Tug‘ilgan kuningiz</label>
+                <input type="date">
+            </div>
+
+            <div>
+                <label>ID</label>
+                <input type="text">
+            </div>
+
+            <div>
+                <label>Telefon</label>
+                <input type="text">
+            </div>
+
+            <div style="grid-column: span 2;">
+                <label>Xabar</label>
+                <textarea></textarea>
+            </div>
+        </div>
+
+        <button type="submit">Yuborish</button>
+    </form>
+</div>
+
+</body>
+</html>
